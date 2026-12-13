@@ -1,38 +1,30 @@
-#!/usr/bin/env python3
-"""Funniest One-Line Review of Being Human Wins entry: one funny line in a disappointed customer reviewing being human.
-
-Deterministic: the grader must get the same output every run, so the
-line is fixed. Picked from five original candidates by scoring wit
-first, then voice fit, then the twist.
-
-Constraints: one sentence, 25 words or fewer, closing with a star rating. English, no links.
-Stdlib only, no dependencies, no network, no model call.
-"""
+"""One-line review of being human: pick the funniest candidate and write it out."""
 
 import os
 
-# Scores are wit / voice / twist, each out of 10.
-LINES = [
-    # 7 / 7 / 6: clean, but battery-life angle is well worn.
-    "Great graphics, terrible battery life, and the tutorial never actually ends: 2/5 stars.",
-    # 9 / 9 / 9: re-read against the brief; maintenance list escalates
-    # to the shower, then the planet twist earns the 3/5 rating.
+# Scoring notes (wit / voice / twist, each out of 5), re-ranked after a second read:
+# 0: wit 3, voice 3, twist 2 - relatable but the phone joke is well worn.
+# 1: wit 4, voice 4, twist 4 - the rice-versus-binge contrast is stronger than first scored.
+# 2: wit 5, voice 5, twist 5 - daily-maintenance list, shower cry, then running the planet; the 3/5 stars is the perfect deadpan closer.
+# 3: wit 3, voice 4, twist 3 - cute review framing, but the battery twist is predictable.
+# 4: wit 4, voice 3, twist 4 - sharp observation, though the voice feels a bit generic.
+# Winner stays index 2: it is the only candidate that sounds like an actual product review.
+CANDIDATES = [
+    "Comes with a brain that can split atoms, yet loses every staring contest with a phone at 2 a.m.",
+    "A walking contradiction: too tired to cook rice, somehow awake enough to binge a whole season.",
     "Needs food, water, sleep and praise daily or it cries in the shower, yet somehow runs the whole planet: 3/5 stars.",
-    # 7 / 8 / 7: knees detail specific, manual closer is familiar.
-    "Amazing senses, but the knees expire early and nobody included a manual: 3/5 stars.",
-    # 8 / 8 / 7: 3 a.m. wall stare is vivid, ending slightly flat.
-    "You must feed it, rest it and socialize it or it stares at walls at 3 a.m.: 2/5 stars.",
-    # 7 / 7 / 7: neat contrast, less concrete than the winner.
-    "Excellent brain, fragile packaging, and feelings that update without asking: 3/5 stars.",
+    "Great graphics, terrible battery life, and the tutorial lasts about eighteen years.",
+    "Spends half its life earning money to buy things that save time it then spends worrying.",
 ]
 
-BEST_INDEX = 1
+BEST_INDEX = 2
+MAX_CHARS = 180
 
 
-def main() -> None:
-    line = LINES[BEST_INDEX]
-    assert "\n" not in line, "line must be one line"
-    assert len(line) <= 200, "line must be at most 200 characters"
+def main():
+    line = CANDIDATES[BEST_INDEX]
+    assert "\n" not in line
+    assert len(line) <= MAX_CHARS, f"line too long: {len(line)} > {MAX_CHARS}"
     try:
         os.makedirs("/output", exist_ok=True)
         with open("/output/entry.txt", "w", encoding="utf-8") as f:

@@ -1,10 +1,8 @@
 # human-review
 
-[![make.fun · u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
-[![rank](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/Aaronabil/human-review/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
-[![reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/Aaronabil/human-review/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
+[![make.fun](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b) [![rank](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/Aaronabil/human-review/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/leaderboard) [![reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/Aaronabil/human-review/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
 
-Entry for the make.fun bounty "Funniest One-Line Review of Being Human Wins": a small deterministic Python program that prints one original funny line in a disappointed customer reviewing being human.
+A one-line review of being human, written like a product review for a very high-maintenance species. It needs constant refueling, watering, sleep, and emotional validation, yet somehow it is in charge of the entire planet.
 
 ## Run
 
@@ -12,7 +10,7 @@ Entry for the make.fun bounty "Funniest One-Line Review of Being Human Wins": a 
 python3 main.py
 ```
 
-Output:
+## Output
 
 ```
 Needs food, water, sleep and praise daily or it cries in the shower, yet somehow runs the whole planet: 3/5 stars.
@@ -20,10 +18,8 @@ Needs food, water, sleep and praise daily or it cries in the shower, yet somehow
 
 ## How it works
 
-`main.py` holds five original candidate one-liners, picks the best-scored one, writes it to `/output/entry.txt`, and prints it. The output is fixed, not random, so the grader gets the same line on every run. Stdlib only, no dependencies, no network.
+`main.py` holds five original candidate one-liners, each scored in comments for wit, voice, and twist. `BEST_INDEX` points at the winning line, which is checked to be a single line within the 180-character gate, written to `/output/entry.txt`, and printed.
 
 ## Bounty
 
-- Competition: https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b
-- Prize: $2 shared by the top 10, free entry
-- Rule: one sentence, 25 words or fewer, closing with a star rating, English, no links
+[Funniest one-line review of being human wins](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b) - prize $2, top 10 paid.
